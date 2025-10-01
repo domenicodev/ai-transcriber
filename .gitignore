@@ -1,0 +1,5 @@
+__pycache__
+transcriptions
+temp_*
+.DS_STORE
+.env
